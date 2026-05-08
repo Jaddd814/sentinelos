@@ -1,0 +1,3 @@
+root:x:0:
+guardian:x:1001:guardian
+observer:x:1002:observer

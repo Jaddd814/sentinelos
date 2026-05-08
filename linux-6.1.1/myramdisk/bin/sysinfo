@@ -1,0 +1,7 @@
+#!/bin/sh
+echo "Hostname    : $(hostname)"
+echo "Datetime    : $(date)"
+echo "Uptim       : $(uptime)"
+echo "User        : $(whoami) (Home: $HOME)"
+echo "Processes   : $(ps | wc -l)"
+echo "Free Memory : $(free -m | grep Mem | awk '{print $4}') MB"
